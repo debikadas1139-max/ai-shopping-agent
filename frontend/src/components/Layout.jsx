@@ -10,7 +10,12 @@ const LINKS = [
 ];
 
 const linkClass = ({ isActive }) =>
+<<<<<<< HEAD
   `whitespace-nowrap rounded-lg px-3 py-1.5 text-sm font-semibold transition-colors ${isActive ? "bg-leaf text-white" : "text-ink hover:bg-leaf-soft"
+=======
+  `whitespace-nowrap rounded-lg px-3 py-1.5 text-sm font-semibold transition-colors ${
+    isActive ? "bg-leaf text-white" : "text-ink hover:bg-leaf-soft"
+>>>>>>> f457a5288ac7e417cca1e29aebe8794c0ee404b0
   }`;
 
 export default function Layout() {
@@ -35,7 +40,11 @@ export default function Layout() {
             <span className="grid h-8 w-8 place-items-center rounded-lg bg-leaf text-white">
               <Leaf size={18} aria-hidden="true" />
             </span>
+<<<<<<< HEAD
             NexCart
+=======
+            Larder
+>>>>>>> f457a5288ac7e417cca1e29aebe8794c0ee404b0
           </Link>
 
           <nav aria-label="Main" className="order-3 -mx-1 flex w-full gap-1 overflow-x-auto px-1 sm:order-none sm:w-auto sm:flex-1">

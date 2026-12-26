@@ -34,7 +34,11 @@ export default function OrderConfirmationPage() {
       {justPlaced && (
         <div className="mb-5 flex items-center gap-3 text-leaf-deep">
           <CheckCircle2 size={32} aria-hidden="true" />
+<<<<<<< HEAD
           <h1 className="text-3xl font-bold">Order placed</h1>
+=======
+          <h1 className="text-3xl font-bold">Demo order placed</h1>
+>>>>>>> f457a5288ac7e417cca1e29aebe8794c0ee404b0
         </div>
       )}
       {!justPlaced && <h1 className="mb-5 text-3xl font-bold">Order #{order.id}</h1>}

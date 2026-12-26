@@ -105,7 +105,11 @@ export default function CheckoutPage() {
 
           <div className="mt-5 flex flex-wrap gap-2">
             <button type="button" className="btn-primary" onClick={placeOrder} disabled={!confirmed || submitting || loading}>
+<<<<<<< HEAD
               {submitting ? "Placing order…" : `Place order (${formatPrice(summary.total)})`}
+=======
+              {submitting ? "Placing order…" : `Place demo order (${formatPrice(summary.total)})`}
+>>>>>>> f457a5288ac7e417cca1e29aebe8794c0ee404b0
             </button>
             <Link to="/cart" className="btn-secondary">Back to basket</Link>
           </div>
