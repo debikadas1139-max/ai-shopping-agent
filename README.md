@@ -133,13 +133,8 @@ Create a `.env` file inside the `backend/` folder:
 
 ```env
 GROQ_API_KEY=gsk_your_actual_groq_api_key_here
-<<<<<<< HEAD
 GROQ_MODEL=openai/gpt-oss-120b
 GROQ_VISION_MODEL=qwen/qwen3.8-27b
-=======
-GROQ_MODEL=qwen/qwen3-32b
-GROQ_VISION_MODEL=meta-llama/llama-4-scout-17b-16e-instruct
->>>>>>> f457a5288ac7e417cca1e29aebe8794c0ee404b0
 DATABASE_URL=sqlite:///./store.db
 FRONTEND_ORIGIN=http://localhost:5173
 ```
