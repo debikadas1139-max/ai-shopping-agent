@@ -194,13 +194,7 @@ pytest
 
 ## 📸 Screenshots
 
-<<<<<<< HEAD
 - **Grocery Catalog & Filters:** ![Catalog View](screenshot/catalog.png)
 - **AI Shopping Assistant Chat:** ![AI Assistant](screenshot/Ai_Assistant.png)
 - **Visual Search (Shop by Image):** ![Visual Search](screenshot/image_search.png)
 - **Order History:** ![Order History](screenshot/order_history.png)
-=======
-- **Grocery Catalog & Filters:** ![Catalog View](screenshots/Catalog-image.png)
-- **AI Shopping Assistant Chat:** ![AI Assistant](screenshots/Ai-assistance-image.png)
-- **Visual Search (Shop by Image):** ![Visual Search](screenshots/Image-search.png)
->>>>>>> f457a5288ac7e417cca1e29aebe8794c0ee404b0
