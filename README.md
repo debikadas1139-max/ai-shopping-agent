@@ -1,4 +1,4 @@
-# 🛒 AI Shopping Agent — Full-Stack Intelligent E-Commerce Store
+# 🛒 NexCart - AI Shopping Agent
 
 An AI-powered grocery and specialty food e-commerce web application built with **React**, **FastAPI**, **LangChain**, and **Groq LLM/Vision**. Users can browse and filter a seeded product catalog, chat with an intelligent shopping assistant for personalized recommendations, search for products by uploading images, and manage their cart and orders.
 
@@ -8,7 +8,7 @@ An AI-powered grocery and specialty food e-commerce web application built with *
 
 - **🛍️ Interactive Product Catalog:** Browse 32+ seeded grocery items across categories (`honey`, `oil`, `nuts`, `seeds`, `grains`, `tea`, `coffee`, `snacks`, `dairy-alt`) with real-time filtering by category, maximum price, minimum customer rating, organic status, and price sorting.
 - **🤖 Conversational AI Shopping Assistant:** Powered by **LangChain** and **Groq (`qwen/qwen3-32b`)** to understand natural language queries, query the live SQLite database via tool-calling, compare products, and suggest personalized recommendations.
-- **📸 Visual Search (Shop by Image):** Upload a photo of any food or grocery item; a **Groq Vision model (`meta-llama/llama-4-scout-17b-16e-instruct`)** identifies the item and matches it with relevant products in the store catalog.
+- **📸 Visual Search (Shop by Image):** Upload a photo of any food or grocery item; a **Groq Vision model (`qwen/qwen3.8-27b`)** identifies the item and matches it with relevant products in the store catalog.
 - **🛒 Cart & Order Management:** Add items to a persistent cart drawer with backend-calculated totals, place demo orders persisted in SQLite, and track order history in the **My Orders** view.
 - **⚡ Modern Decoupled Architecture:** Fast, type-safe REST API backend with interactive Swagger documentation (`/docs`) paired with a responsive Vite + Tailwind CSS frontend.
 
